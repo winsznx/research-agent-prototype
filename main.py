@@ -133,7 +133,7 @@ async def plan_step(query: str) -> dict:
 async def search_step(search_terms: str) -> str:
     """Call Gemini with native Google Search grounding."""
     response = await google_client.aio.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=search_terms,
         config=types.GenerateContentConfig(
             system_instruction=(

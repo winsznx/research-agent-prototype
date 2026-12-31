@@ -1,0 +1,21 @@
+{
+  "run": "7c255b4fc2",
+  "provider": "google",
+  "from": "gemini-2.5-flash",
+  "to": "gemini-3.5-flash-lite",
+  "shutdown": "2026-12-01",
+  "cases": {
+    "case-01": "2a29565f88885b62556e4e0e697e5fd04c58bb488bc0a23f74a310d2965506df",
+    "case-02": "86b2a49e9bd7216a2af291c90f9373de6485ab24de8182d6b4487a957724ccf8",
+    "case-03": "d8e3b0b9c1ad4b6ffe7f53b5eb7dcc8e8f80fe8476c09d431534c42e91ed485a",
+    "case-04": "f1bf240507dccdb598b4ae1b499a3f906beb21ea6d2f826a85ff85c125916d8b",
+    "case-05": "c39f07d944316cf58e5cd7892717ea95eb6f6425fea4add9822780215be37244",
+    "case-06": "8e315c09dd530b24a5af660644790fa2afa4408ed9124dd21df6a8a76c2c95df",
+    "case-07": "f243ceadc0e43b4ca0f16ad464cd423956aacf61e087b6c54b20aa73daa3dfcb",
+    "case-08": "adc9fc1b56b85cfba3258204449b3b26d9f2ba802f2c68f5dd982bd26949eb97",
+    "case-09": "0b43bb65c090251e4b55f01ef20c86fc2d88883b5179295b69ef71c1910e2b75",
+    "case-10": "fdd8ef3b7535cb662b8c4d92cb7f2b909c0fa61d837b52af4a9fb24c4bcf1e66",
+    "case-11": "28fd30dccdff1d074c3f5ca1eb622d77d4afce73ca0efd6dcebd19761a13938a",
+    "case-12": "aa99754eaffab66d643e766ca1c33cae5fc32cda7d1ba2cf2be229965ee2f746"
+  }
+}
